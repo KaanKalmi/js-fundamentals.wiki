@@ -50,3 +50,21 @@ Hier is een voorbeeld van hoe substring(1, 10) werkt:
 
 ![image](https://github.com/KaanKalmi/js-fundamentals/assets/144000125/80e874bc-9088-41f1-9e95-5a17de69ddb4)
 
+### string concatenation
+![image](https://github.com/KaanKalmi/js-fundamentals/assets/144000125/0a00d1b1-c391-489e-97f4-32a845a5e915)
+
+### Text ellipsis 
+![image](https://github.com/KaanKalmi/js-fundamentals/assets/144000125/729ff6d9-f98b-4185-a519-c653de8a577b)
+
+### String Interpolation
+![image](https://github.com/KaanKalmi/js-fundamentals/assets/144000125/09a6f8a0-84a7-4089-9842-0b6b6a5dd0d5)
+
+### String interpolation advanced
+![image](https://github.com/KaanKalmi/js-fundamentals/assets/144000125/a817ff8d-bd63-4883-ba12-69228e9f3245)
+
+### Multiline string
+![image](https://github.com/KaanKalmi/js-fundamentals/assets/144000125/80463144-e365-4dd8-974a-c9b7b4612f63)
+
+### Nutrition table
+![image](https://github.com/KaanKalmi/js-fundamentals/assets/144000125/5c292ce9-f4be-4e82-9185-26addfd62da1)
+
